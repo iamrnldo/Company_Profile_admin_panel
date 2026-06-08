@@ -68,7 +68,7 @@ define('BASE_URL', 'http://localhost:3000');
 Buka terminal di folder project:
 
 ```bash
-cd /d/Joki_Result/nando/company_profile
+cd ./company_profile
 ```
 
 Jalankan server:
