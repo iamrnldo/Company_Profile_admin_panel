@@ -1,9 +1,9 @@
 -- phpMyAdmin SQL Dump
--- version 5.2.0
+-- version 5.2.3
 -- https://www.phpmyadmin.net/
 --
--- Host: 127.0.0.1
--- Generation Time: Apr 14, 2026 at 02:15 PM
+-- Host: localhost:3306
+-- Generation Time: Jun 08, 2026 at 12:41 AM
 -- Server version: 8.0.30
 -- PHP Version: 8.1.10
 
@@ -40,7 +40,19 @@ CREATE TABLE `clients` (
 --
 
 INSERT INTO `clients` (`id`, `name`, `logo`, `created_at`, `updated_at`) VALUES
-(1, 'sfdg', 'clients/69dd6713b9475_1776117523.jpg', '2026-04-13 21:58:43', '2026-04-13 23:22:07');
+(2, 'Pertamina', 'clients/6a260d021925f_1780878594.jpg', '2026-06-08 00:29:54', '2026-06-08 00:29:54'),
+(3, 'Cat', 'clients/6a260d1bd7fb0_1780878619.png', '2026-06-08 00:30:19', '2026-06-08 00:30:19'),
+(4, 'Kementrian Perhubungan', 'clients/6a260d293aa70_1780878633.jpg', '2026-06-08 00:30:33', '2026-06-08 00:30:33'),
+(5, 'Elnusa', 'clients/6a260d30bbd79_1780878640.png', '2026-06-08 00:30:40', '2026-06-08 00:30:40'),
+(6, 'EMP', 'clients/6a260d39ca508_1780878649.jpg', '2026-06-08 00:30:49', '2026-06-08 00:30:49'),
+(7, 'Halliburton', 'clients/6a260d41d131c_1780878657.png', '2026-06-08 00:30:57', '2026-06-08 00:30:57'),
+(8, 'Pelindo III', 'clients/6a260d4b7106d_1780878667.jpg', '2026-06-08 00:31:07', '2026-06-08 00:31:07'),
+(9, 'PJB', 'clients/6a260d556c609_1780878677.png', '2026-06-08 00:31:17', '2026-06-08 00:31:17'),
+(10, 'PLN P', 'clients/6a260d5d24c0f_1780878685.jpg', '2026-06-08 00:31:25', '2026-06-08 00:31:25'),
+(11, 'PP', 'clients/6a260d6520aec_1780878693.png', '2026-06-08 00:31:33', '2026-06-08 00:31:33'),
+(12, 'PSN', 'clients/6a260d6c7eb23_1780878700.jpg', '2026-06-08 00:31:40', '2026-06-08 00:31:40'),
+(13, 'PTPTN XI', 'clients/6a260d751fb25_1780878709.jpg', '2026-06-08 00:31:49', '2026-06-08 00:31:49'),
+(14, 'PTPN X', 'clients/6a260d7e839ae_1780878718.jpg', '2026-06-08 00:31:58', '2026-06-08 00:31:58');
 
 -- --------------------------------------------------------
 
@@ -62,7 +74,7 @@ CREATE TABLE `contact` (
 --
 
 INSERT INTO `contact` (`id`, `address`, `phone`, `email`, `maps_embed`, `updated_at`) VALUES
-(1, 'Alamat perusahaanwdwd', '021-0000000dw', 'info@company.comdwd', '<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63229.73634608201!2d113.2561683654785!3d-7.909844612690907!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd6510d1e5c36dd%3A0xa17f821775705a5e!2sTugu%20Boundaries!5e0!3m2!1sen!2sid!4v1776123886787!5m2!1sen!2sid\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>', '2026-04-13 23:44:58');
+(1, 'Komplek Ruko Palem Ganda Asri, No 10. Jl Meruyung Raya,          Meruyung, Limo, Kota Depok, Jawa Barat, 16514', '+62 812 1100 9385', 'ipung@cakrawalamandiri.com', '<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.363491847235!2d106.69934317481137!3d-6.3469555620956415!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69e59f0f2bc7fd%3A0x6fbb330e8c5787fd!2sJl.%20Raya%20Puspitek%20No.10a%2C%20Bakti%20Jaya%2C%20Kec.%20Setu%2C%20Kota%20Tangerang%20Selatan%2C%20Banten%2015315!5e0!3m2!1sid!2sid!4v1780878980516!5m2!1sid!2sid\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\" referrerpolicy=\"no-referrer-when-downgrade\"></iframe>', '2026-06-08 00:36:41');
 
 -- --------------------------------------------------------
 
@@ -84,7 +96,7 @@ CREATE TABLE `hero` (
 --
 
 INSERT INTO `hero` (`id`, `company_name`, `tagline`, `logo`, `background_image`, `updated_at`) VALUES
-(1, 'PT CAKRAWALA INDONESIA MANDIRI', 'indonesia', 'hero/69dd7f8fdad4b_1776123791.jpg', 'hero/69dd7cf443b4a_1776123124.jpg', '2026-04-13 23:43:11');
+(1, 'PT CAKRAWALA INDONESIA MANDIRI', 'General Trading, Construction and Electrical', 'hero/6a26054d5cd65_1780876621.png', 'hero/6a26054d5d84e_1780876621.jpeg', '2026-06-07 23:59:00');
 
 -- --------------------------------------------------------
 
@@ -105,7 +117,7 @@ CREATE TABLE `kata_pengantar` (
 --
 
 INSERT INTO `kata_pengantar` (`id`, `description`, `quote`, `image`, `updated_at`) VALUES
-(1, '<p>Perusahaan yang sangat keren</p>', 'oke okek', 'kata-pengantar/69dd7f055af3f_1776123653.jpg', '2026-04-13 23:40:53');
+(1, '<p class=\"ql-align-justify\"><strong>PT. CIM (Cakrawala Indonesia Mandiri) adalah perusahaan swasta yang didirikan pada 2014 dan bergerak dalam bidang Service dan general trading untuk beberapa sektor industri seperti Konstruksi dan Electrical, berlokasi di Jl. Meruyung Raya, Ruko Komplek Palem Ganda Asri no 10, Limo, Kota Depok, Jawa Barat. PT. CIM selalu menekankan pada aspek profesional, berorientasi pada kualitas dan ketepatan waktu dalam pelayanan kebutuhan costumer.</strong></p><p class=\"ql-align-justify\"><strong>&nbsp;</strong></p><p class=\"ql-align-justify\"><strong>Dengan berdasar pada motto perusahaan kami, “The Right Partner For Your Business”, PT. CIM selalu berusaha memberikan pelayan yang terbaik untuk semua costumer, bukan hanya sebagai supplier, kami berusaha menjadi Partner&nbsp;terbaik dalam bisnis anda.</strong></p><p class=\"ql-align-justify\"><strong>&nbsp;</strong></p><p class=\"ql-align-justify\"><strong>&nbsp;</strong></p><p><br></p>', 'Pelayanan terbaik dapat dicapai oleh PT. Cakrawala Indonesia Mandiri, dengan dukungan seluruh sumber daya perusahaan yang professional, dan penerapan manajemen efektif-eﬁsien.', 'kata-pengantar/6a26072cd6ab5_1780877100.png', '2026-06-08 00:05:00');
 
 -- --------------------------------------------------------
 
@@ -126,7 +138,10 @@ CREATE TABLE `misi` (
 --
 
 INSERT INTO `misi` (`id`, `content`, `sort_order`, `created_at`, `updated_at`) VALUES
-(2, 'okee deh', 1, '2026-04-13 23:23:52', '2026-04-13 23:24:04');
+(6, 'Memberikan effisiensi dalam pengadaan barang kebutuhan operasional', 2, '2026-06-08 00:06:54', '2026-06-08 00:07:04'),
+(7, 'Memberikan solusi dan team yang handal, solid dalam setiap project', 3, '2026-06-08 00:07:10', '2026-06-08 00:07:10'),
+(8, 'Memberikan layanan yang tepat mulai dari pengadaan, service hingga delivery', 4, '2026-06-08 00:07:18', '2026-06-08 00:07:18'),
+(9, 'Dengan jaringan yang luas, kemampuan searching yang handal dan tim yang solid, siap untuk bersaing dengan pola bisnis modern', 5, '2026-06-08 00:07:25', '2026-06-08 00:07:25');
 
 -- --------------------------------------------------------
 
@@ -147,7 +162,12 @@ CREATE TABLE `product_categories` (
 --
 
 INSERT INTO `product_categories` (`id`, `name`, `description`, `created_at`, `updated_at`) VALUES
-(1, 'wff', 'fwfw', '2026-04-13 21:57:18', '2026-04-13 21:57:18');
+(2, 'Gedung', '', '2026-06-08 00:09:43', '2026-06-08 00:10:14'),
+(3, 'Kantor', '', '2026-06-08 00:10:21', '2026-06-08 00:10:21'),
+(4, 'Irigasi', '', '2026-06-08 00:10:29', '2026-06-08 00:10:29'),
+(5, 'Gudang', '', '2026-06-08 00:10:33', '2026-06-08 00:10:33'),
+(6, 'Hydrant', '', '2026-06-08 00:10:41', '2026-06-08 00:10:41'),
+(7, 'Fire Alarm System', '', '2026-06-08 00:10:50', '2026-06-08 00:10:50');
 
 -- --------------------------------------------------------
 
@@ -168,7 +188,12 @@ CREATE TABLE `product_images` (
 --
 
 INSERT INTO `product_images` (`id`, `category_id`, `image`, `created_at`, `updated_at`) VALUES
-(1, 1, 'products/69dd66c820ace_1776117448.jpg', '2026-04-13 21:57:28', '2026-04-13 23:22:07');
+(2, 3, 'products/6a2608a67e32a_1780877478.jpeg', '2026-06-08 00:11:18', '2026-06-08 00:11:18'),
+(3, 7, 'products/6a2608e63f479_1780877542.jpeg', '2026-06-08 00:12:22', '2026-06-08 00:12:22'),
+(4, 6, 'products/6a2608fa78fb5_1780877562.jpeg', '2026-06-08 00:12:42', '2026-06-08 00:12:42'),
+(5, 5, 'products/6a260901abd19_1780877569.jpeg', '2026-06-08 00:12:49', '2026-06-08 00:12:49'),
+(6, 4, 'products/6a2609073c47e_1780877575.jpeg', '2026-06-08 00:12:55', '2026-06-08 00:12:55'),
+(7, 2, 'products/6a26090eddd74_1780877582.jpeg', '2026-06-08 00:13:02', '2026-06-08 00:13:02');
 
 -- --------------------------------------------------------
 
@@ -193,9 +218,18 @@ CREATE TABLE `projects` (
 --
 
 INSERT INTO `projects` (`id`, `project_name`, `client`, `description`, `year`, `status`, `image`, `created_at`, `updated_at`) VALUES
-(1, 'wdwdw', 'dwdw', '0', 2026, 'selesai', 'projects/69dd6799059bf_1776117657.jpg', '2026-04-13 22:00:57', '2026-04-13 22:00:57'),
-(2, 'wdwdwutfg', 'r22r2r', '0', 2024, 'on_progress', 'projects/69dd6c4ebe284_1776118862.jpg', '2026-04-13 22:21:02', '2026-04-13 23:15:48'),
-(3, 'wdwdwfwfw', 'fwfw', '0', 2026, 'selesai', 'projects/69dd75d8455ec_1776121304.png', '2026-04-13 23:01:44', '2026-04-13 23:01:44');
+(4, 'PT. PERTAMINA EP', 'PT. PERTAMINA EP', '0', '2026', 'selesai', '', '2026-06-08 00:15:19', '2026-06-08 00:15:19'),
+(5, 'PT. VISI MULTI ARTHA', 'PT. VISI MULTI ARTHA', '0', '2026', 'selesai', '', '2026-06-08 00:15:53', '2026-06-08 00:16:02'),
+(6, 'PT. Halliburton Indonesia', 'PT. Halliburton Indonesia', '0', '2026', 'selesai', '', '2026-06-08 00:17:04', '2026-06-08 00:17:04'),
+(7, 'PT. PP (Persero)', 'PT. PP (Persero)', '0', '2026', 'selesai', '', '2026-06-08 00:17:50', '2026-06-08 00:17:50'),
+(8, 'PT. PLN PUSHARLIS', 'PT. PLN PUSHARLIS', '0', '2026', 'selesai', '', '2026-06-08 00:18:26', '2026-06-08 00:18:26'),
+(9, 'PT. PLN (Persero) UIT JBT (Jawa Bagian Tengah)', 'PT. PLN (Persero) UIT JBT (Jawa Bagian Tengah)', '0', '2024', 'on_progress', '', '2026-06-08 00:19:09', '2026-06-08 00:20:16'),
+(10, 'PT. PLN (Persero) UIT JBTB (Jawa Bagian Timur dan Bali)', 'PT. PLN (Persero) UIT JBTB (Jawa Bagian Timur dan Bali)', '0', '2024', 'on_progress', '', '2026-06-08 00:19:44', '2026-06-08 00:20:03'),
+(11, 'PT. PLN (Persero) UIT JBB (Jawa Bagian Barat)', 'PT. PLN (Persero) UIT JBB (Jawa Bagian Barat)', '0', '2024', 'on_progress', '', '2026-06-08 00:21:35', '2026-06-08 00:21:35'),
+(12, 'PT. Pasifik Satelit Nusantara', 'PT. Pasifik Satelit Nusantara', '0', '2024', 'selesai', '', '2026-06-08 00:22:30', '2026-06-08 00:22:30'),
+(13, 'PT. Pelabuhan Indonesia (Persero) Regional 3', 'PT. Pelabuhan Indonesia (Persero) Regional 3', '0', '2026', 'selesai', '', '2026-06-08 00:23:47', '2026-06-08 00:23:47'),
+(14, 'PT. Perkebunan Nusantara XI', 'PT. Perkebunan Nusantara XI', '0', '2026', 'selesai', '', '2026-06-08 00:24:21', '2026-06-08 00:24:21'),
+(15, 'PT. Perkebunan Nusantara X', 'PT. Perkebunan Nusantara X', '0', '2026', 'selesai', '', '2026-06-08 00:25:58', '2026-06-08 00:25:58');
 
 -- --------------------------------------------------------
 
@@ -218,8 +252,8 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`id`, `name`, `email`, `password`, `status`, `created_at`, `updated_at`) VALUES
-(1, 'Administrator', 'admin@company.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'tidak', '2026-04-13 22:05:58', '2026-04-13 22:09:09'),
-(2, 'Ronald budi abdul wahid', 'iamrnldo@gmail.com', '$2y$10$L.9ig3g43tMmmIOh273Ms.gt5eTYCv8q52bMrJksUhExyf6GF9Tqi', 'aktif', '2026-04-13 22:08:50', '2026-04-13 22:08:50');
+(3, 'Administrator', 'admin@company.com', '$2y$10$Hhy/sBBGLFc0HBBIiofyGuT9ZJNO7rhz0jof3J8.jw.ELkaf9L0ua', 'aktif', '2026-05-22 08:37:34', '2026-05-22 08:37:34'),
+(4, 'Nando', 'nando@gmail.com', '$2y$10$.ob9VRxmh3GkSFT8ShLA6OANjRbUQIHK0z8Kf7alSK7Ma8gb1gyiK', 'aktif', '2026-06-08 00:39:14', '2026-06-08 00:39:14');
 
 -- --------------------------------------------------------
 
@@ -238,7 +272,7 @@ CREATE TABLE `visi` (
 --
 
 INSERT INTO `visi` (`id`, `content`, `updated_at`) VALUES
-(1, 'Visi perusahaan kami...', '2026-04-13 21:31:49');
+(1, 'PT. CIM memiliki visi sebagai perusahaan yang selalu mengutamakan profesionalitas, kualitas dan ketepatan waktu dalam pelayanan kebutuhan costumer', '2026-06-08 00:07:47');
 
 --
 -- Indexes for dumped tables
@@ -314,7 +348,7 @@ ALTER TABLE `visi`
 -- AUTO_INCREMENT for table `clients`
 --
 ALTER TABLE `clients`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=15;
 
 --
 -- AUTO_INCREMENT for table `contact`
@@ -338,31 +372,31 @@ ALTER TABLE `kata_pengantar`
 -- AUTO_INCREMENT for table `misi`
 --
 ALTER TABLE `misi`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
 
 --
 -- AUTO_INCREMENT for table `product_categories`
 --
 ALTER TABLE `product_categories`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
 -- AUTO_INCREMENT for table `product_images`
 --
 ALTER TABLE `product_images`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
 
 --
 -- AUTO_INCREMENT for table `projects`
 --
 ALTER TABLE `projects`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=16;
 
 --
 -- AUTO_INCREMENT for table `users`
 --
 ALTER TABLE `users`
-  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
 
 --
 -- AUTO_INCREMENT for table `visi`
